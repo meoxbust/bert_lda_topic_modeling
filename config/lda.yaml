@@ -1,0 +1,4 @@
+num_topics: [10, 20, 50, 98]
+alpha: 0.01
+beta: 0.01
+passes: 10

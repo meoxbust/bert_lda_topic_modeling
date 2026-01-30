@@ -1,0 +1,4 @@
+n_neighbors: 15
+n_components: 2
+min_dist: 0.1
+metric: cosine
